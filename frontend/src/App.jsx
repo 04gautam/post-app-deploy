@@ -9,14 +9,14 @@ function App() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const res = await axios.post("http://localhost:3000/posts", { post });
+    const res = await axios.post("https://post-app-deploy-two.vercel.app/posts", { post });
     setPost("");
     setMessage((prev) => [...prev, res.data]);
   };
 
   useEffect(() => {
     (async () => {
-      const res = await axios.get("http://localhost:3000/allpost");
+      const res = await axios.get("https://post-app-deploy-two.vercel.app/allpost");
       setMessage(res.data);
     })();
   }, []);
