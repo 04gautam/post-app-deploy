@@ -1,0 +1,95 @@
+/* Basic reset and font setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+/* Main container */
+.app_container {
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  color: #00fff0;
+}
+
+/* Form styling */
+.post_form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.post_input {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.post_input::placeholder {
+  color: #aaa;
+}
+
+.post_button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #00fff0;
+  color: #000;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.post_button:hover {
+  background: #00bfa5;
+}
+
+/* Card container */
+.card_container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual post card */
+.post_card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.post_card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.2);
+}
